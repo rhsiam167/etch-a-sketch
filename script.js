@@ -66,6 +66,7 @@ clear.addEventListener('click',()=>{
     const clearBox=document.querySelectorAll(".box");
     clearBox.forEach((box)=>{
         box.style.backgroundColor="";
+        box.style.border="0.5px dashed #e5e7eb";
     })
 })
 

@@ -7,6 +7,16 @@
     color: #1f2937;
 }
 
+a{
+    text-decoration: none;
+    font-size: small;
+}
+
+span{
+    font-size:medium;
+    font-weight: bold;
+}
+
 button{
     cursor: pointer;
     font-weight: bold;
